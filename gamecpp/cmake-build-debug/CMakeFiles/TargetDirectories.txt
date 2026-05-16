@@ -1,0 +1,3 @@
+C:/Users/ayubg/Desktop/gamecpp/cmake-build-debug/CMakeFiles/gamecpp.dir
+C:/Users/ayubg/Desktop/gamecpp/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/ayubg/Desktop/gamecpp/cmake-build-debug/CMakeFiles/rebuild_cache.dir

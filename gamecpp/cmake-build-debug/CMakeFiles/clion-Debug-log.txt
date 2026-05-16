@@ -1,0 +1,4 @@
+"C:\Program Files\JetBrains\CLion 2025.2.3\bin\cmake\win\x64\bin\cmake.exe" -DCMAKE_BUILD_TYPE=Debug "-DCMAKE_MAKE_PROGRAM=C:/Program Files/JetBrains/CLion 2025.2.3/bin/ninja/win/x64/ninja.exe" -G Ninja -S C:\Users\ayubg\Desktop\gamecpp -B C:\Users\ayubg\Desktop\gamecpp\cmake-build-debug
+-- Configuring done (6.0s)
+-- Generating done (0.5s)
+-- Build files have been written to: C:/Users/ayubg/Desktop/gamecpp/cmake-build-debug
